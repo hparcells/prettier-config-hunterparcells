@@ -1,0 +1,44 @@
+{
+  "name": "prettier-config-hunterparcells",
+  "version": "1.0.0",
+  "description": "Hunter's shareable Prettier config.",
+  "author": "Hunter Parcells",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./eslint": "./dist/eslint.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "prettier",
+    "prettier-config",
+    "eslint"
+  ],
+  "peerDependencies": {
+    "eslint": "^10.0.0",
+    "prettier": "^3.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hparcells/prettier-config-hunterparcells.git"
+  }
+}

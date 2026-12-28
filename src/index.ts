@@ -1,0 +1,23 @@
+import type { Config } from 'prettier';
+
+const config: Config = {
+  printWidth: 100,
+  tabWidth: 2,
+  useTabs: false,
+  semi: true,
+  singleQuote: true,
+  quoteProps: 'as-needed',
+  jsxSingleQuote: true,
+  trailingComma: 'none',
+  bracketSpacing: true,
+  objectWrap: 'preserve',
+  bracketSameLine: false,
+  arrowParens: 'always',
+  endOfLine: 'auto',
+  singleAttributePerLine: true,
+  experimentalTernaries: false,
+  experimentalOperatorPosition: 'start',
+  checkIgnorePragma: false
+};
+
+export default config;
